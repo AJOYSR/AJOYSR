@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I’m Ajoy Sarker</h1>
-<h3 align="center">Software Engineer I @ Brain Station 23 PLC | Full-Stack Developer</h3>
+<h3 align="center">Software Engineer II @ Brain Station 23 PLC | Full-Stack Developer</h3>
 
 ---
 
