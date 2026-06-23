@@ -21,7 +21,7 @@
 ---
 
 ### 💼 Experience
-**Software Engineer I — Brain Station 23 PLC (Mar 2024 – Present)**  
+**Software Engineer II — Brain Station 23 PLC (Mar 2024 – Present)**  
 - Built SaaS apps with **NestJS, React, React Native, TypeScript**  
 - Automated **lead generation** from WhatsApp with **Gemini Vision AI, Deepgram & OCR pipelines**  
 - Developed **customizable chatbots** with **vector search & JWT-secured APIs**  
