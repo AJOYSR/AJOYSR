@@ -1,34 +1,14 @@
 <div align="center">
-
-# Ajoy Sarker
-
-**Software Engineer | AI/ML Researcher**
-
-<br />
-
-<a href="https://linkedin.com/in/ajoysrju">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://github.com/AJOYSR">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-&nbsp;
-<a href="mailto:ajoy.stu20181@juniv.edu">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-&nbsp;
-<a href="https://ajoy-sarker.netlify.app">
-  <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-</a>
-&nbsp;
-<a href="https://huggingface.co/ajoysr">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-</a>
-
+  <h1 style="margin-bottom: 0;">Ajoy Sarker</h1>
+  <p style="margin: 2px 0 8px 0;"><b>Software Engineer | AI/ML Researcher</b></p>
+  <p style="margin: 0;">
+    <a href="https://linkedin.com/in/ajoysrju"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/AJOYSR"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="mailto:ajoy.stu20181@juniv.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://ajoy-sarker.netlify.app"><img src="https://img.shields.io/badge/Website-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://huggingface.co/ajoysr"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  </p>
 </div>
-
-<br />
 
 ---
 
@@ -59,13 +39,14 @@ My research sits at the intersection of **trustworthy AI**, **LLM / RAG evaluati
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="" width="28" /> Experience
 
 ### Software Engineer · [Brain Station 23](https://brainstation23.com)
+
 `2024 – Present` · Dhaka, Bangladesh
 
-| | |
-| :--- | :--- |
+|                 |                                                                                                                       |
+| :-------------- | :-------------------------------------------------------------------------------------------------------------------- |
 | **RAG systems** | Pipelines over structured knowledge bases (~**92%** retrieval accuracy, sub-**200ms** latency) with output validation |
-| **LLM agents** | LangGraph workflows with structured outputs and safety guardrails — **1st place**, AI Hackathon 2025 |
-| **Document AI** | Gemini Vision pipelines for schema-constrained extraction at **100K+** records/day |
+| **LLM agents**  | LangGraph workflows with structured outputs and safety guardrails — **1st place**, AI Hackathon 2025                  |
+| **Document AI** | Gemini Vision pipelines for schema-constrained extraction at **100K+** records/day                                    |
 
 ---
 
