@@ -1,67 +1,102 @@
-<h1 align="center">👋 Hi, I’m Ajoy Sarker</h1>
-<h3 align="center">Software Engineer II @ Brain Station 23 PLC | Full-Stack Developer</h3>
+<div align="center">
+
+# Ajoy Sarker
+
+**Software Engineer | AI/ML Researcher**
+
+<br />
+
+<a href="https://linkedin.com/in/ajoysrju">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://github.com/AJOYSR">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+&nbsp;
+<a href="mailto:ajoy.stu20181@juniv.edu">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+&nbsp;
+<a href="https://ajoy-sarker.netlify.app">
+  <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+</a>
+&nbsp;
+<a href="https://huggingface.co/ajoysr">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+</a>
+
+</div>
+
+<br />
 
 ---
 
-### 🚀 About Me
-- 💻 Full-stack developer skilled in **NestJS, Node.js, React, React Native, MongoDB, PostgreSQL, Vector DBs**  
-- 🤖 Worked on **AI-driven solutions** — RAG systems, GenAI chatbots, voice-to-action workflows, and CRM automation  
-- 🌍 Passionate about building scalable, user-centric applications with **clean architecture & modern DevOps practices**  
-- 🎓 MSc & BSc in **Computer Science & Engineering** from Jahangirnagar University, Bangladesh  
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="" width="28" /> About Me
+
+I am a **Software Engineer** at **[Brain Station 23](https://brainstation23.com)** and an **AI/ML Researcher**. I work on **reliable LLM systems** — RAG pipelines, LangGraph agents, and guardrails that catch bad outputs before they reach a user.
+
+My research sits at the intersection of **trustworthy AI**, **LLM / RAG evaluation**, and **low-resource NLP**.
+
+- Building **agentic LLM systems** and **retrieval reliability** tools in production
+- Open to collaboration on **LLM agents**, **RAG evaluation**, and **multilingual NLP**
 
 ---
 
-### 🛠️ Tech Stack
-**Languages:** TypeScript, JavaScript, Python, Java, C/C++, SQL, NoSQL  
-**Frameworks & Libraries:** NestJS, Node.js, React, React Native, Next.js, Django, Tailwind, Material-UI  
-**Databases:** MongoDB, PostgreSQL, Vector DBs (pgvector, Typesense)  
-**AI/ML:** RAG, Fine-tuning, Embedding, LangGraph, Hugging Face, OpenAI/Gemini APIs  
-**Tools:** Docker, Git, Playwright, Postman, Grafana, Prometheus, SonarQube  
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" alt="" width="28" /> Research Interests
 
----
-
-### 💼 Experience
-**Software Engineer II — Brain Station 23 PLC (Mar 2024 – Present)**  
-- Built SaaS apps with **NestJS, React, React Native, TypeScript**  
-- Automated **lead generation** from WhatsApp with **Gemini Vision AI, Deepgram & OCR pipelines**  
-- Developed **customizable chatbots** with **vector search & JWT-secured APIs**  
-- Improved app **performance & testing** with React Query and Playwright  
-
----
-
-### 🌟 Featured Projects
-- **Quiet Lawn (NestJS + Gemini AI)** → AI-powered workflow automation with semantic search & role-based access  
-- **JS-SBU (Next.js + Payload CMS)** → Website builder platform with drag-and-drop, rich text editor & SEO optimization  
-- **Customizable Chat Widget (NestJS + GenAI)** → Chatbot widget with embeddings, JWT auth & branding support  
-- **Rehive (React + React Native)** → Scalable white-label fintech app, deployed on iOS, Android & Web  
-- **Automatic Lead Creator (NestJS + WhatsApp API)** → OCR + AI-powered business card/voice-to-lead automation  
-
----
-
-### 🏆 Achievements
-- 🥇 **AI Hackathon 2025 (Brain Station 23)** — Built AI-driven intent-based product search with hybrid vector search & real-time monitoring  
-- 💡 Solved **2000+ competitive programming problems** on Codeforces, LeetCode, Atcoder & more  
-- 🎖️ Top 30 in **CodeSamurai Hackathon 2022** among 500+ teams  
-
----
-
-### 🌐 Connect With Me
-<p align="left">
-<a href="https://linkedin.com/in/ajoysrju"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/AJOYSR"><img src="https://img.shields.io/badge/GitHub-000?logo=github&logoColor=white" /></a>
-<a href="https://medium.com/@jucse28.384"><img src="https://img.shields.io/badge/Medium-000?logo=medium&logoColor=white" /></a>
-<a href="https://twitter.com/ajoysrju"><img src="https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white" /></a>
-<a href="https://www.codeforces.com/profile/void_main"><img src="https://img.shields.io/badge/Codeforces-445f9d?logo=codeforces&logoColor=white" /></a>
-<a href="https://leetcode.com/Ajoysrk/"><img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black" /></a>
+<p>
+  <img src="https://img.shields.io/badge/Trustworthy%20AI-1F6FEB?style=flat-square" alt="Trustworthy AI" />
+  <img src="https://img.shields.io/badge/Reliable%20LLMs%20%26%20RAG-238636?style=flat-square" alt="Reliable LLMs" />
+  <img src="https://img.shields.io/badge/Agent%20Guardrails-8957E5?style=flat-square" alt="Agent Guardrails" />
+  <img src="https://img.shields.io/badge/Low--Resource%20NLP-BF8700?style=flat-square" alt="Low-Resource NLP" />
+  <img src="https://img.shields.io/badge/Model%20Evaluation-CF222E?style=flat-square" alt="Model Evaluation" />
+  <img src="https://img.shields.io/badge/Robust%20ML-0550AE?style=flat-square" alt="Robust ML" />
 </p>
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img width="48%" src="https://leetcard.jacoblin.cool/Ajoysrk?theme=dark" />
-</p>
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="" width="28" /> Experience
 
+### Software Engineer · [Brain Station 23](https://brainstation23.com)
+`2024 – Present` · Dhaka, Bangladesh
 
+| | |
+| :--- | :--- |
+| **RAG systems** | Pipelines over structured knowledge bases (~**92%** retrieval accuracy, sub-**200ms** latency) with output validation |
+| **LLM agents** | LangGraph workflows with structured outputs and safety guardrails — **1st place**, AI Hackathon 2025 |
+| **Document AI** | Gemini Vision pipelines for schema-constrained extraction at **100K+** records/day |
 
+---
 
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="" width="28" /> Technical Skills
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**ML / NLP**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FF6F00?style=flat-square)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**LLMs & Agents**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-238636?style=flat-square)
+![Guardrails](https://img.shields.io/badge/Guardrails-8957E5?style=flat-square)
+![LoRA%20/%20PEFT](https://img.shields.io/badge/LoRA%20/%20PEFT-0550AE?style=flat-square)
+
+**Systems**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
